@@ -78,3 +78,4 @@ We find that post-pandemic comments expressed significantly more sadness and neu
 - **Pre-2020:** Themes of structural difficulty ("hard making," "making adult," "stay home," "lived closer"), active struggle with the process of building friendships
 - **Post-2020:** Themes of grief and loss ("lost best," "losing best," "best years," "lost today"), processing the dissolution of existing friendships
 
+<img src="topic_modeling.png" width="800"/>
